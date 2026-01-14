@@ -1,1 +1,1 @@
-# ATM-Project-using-C-
+This Repo is all about my project through college life and to be honest some of the code is nowhere to be found this all things i have from my old laptop, this is the time that im happy and frustated because it all manually coded with relying to any ai tools. :)
